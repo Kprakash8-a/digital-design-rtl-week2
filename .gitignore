@@ -1,0 +1,9 @@
+﻿# Compiled simulation binaries & auto-generated exhaustive testbench
+*.out
+*.vvp
+*.vcd
+tb/tb_alu_exhaustive.sv
+
+# Python cache
+__pycache__/
+*.pyc
