@@ -1,4 +1,5 @@
-﻿# Digital Design & RTL Verification - Week 2
+﻿[![Week 2 RTL & Golden Model CI](https://github.com/Kprakash8-a/digital-design-rtl-week2/actions/workflows/ci.yml/badge.svg)](https://github.com/Kprakash8-a/digital-design-rtl-week2/actions/workflows/ci.yml)
+# Digital Design & RTL Verification - Week 2
 
 Combinational RTL designs, self-checking SystemVerilog testbenches (`iverilog`), and an exhaustive Python golden reference model (1,536 ALU vectors) orchestrated via `run_week2.py`.
 
